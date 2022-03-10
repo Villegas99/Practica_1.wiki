@@ -8,7 +8,7 @@ Se implementara un sistema basado en microcontrolador que decodifique un número
 
 Para el desarrollo de esta practica se utilizara:
  1. Protoboard
-![image](https://www.google.com/url?sa=i&url=https%3A%2F%2Felectronicamade.com%2Fprotoboard-placa-de-prueba%2F&psig=AOvVaw22de__T84HXjS_vA-Aw0lM&ust=1647022980329000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPCB1fCUvPYCFQAAAAAdAAAAABAP)
+![image](https://github.com/sherloher14/tec/blob/a01ceb76c1fcfe063de4c2bdf3535412ec295628/comprar-placa-protoboard-mediana-400-contactos-precio-oferta.jpg)
  2. PIC18F4550/ATmega328p
  3. 2 Dip Switch o Switch deslizable de 4 posiciones
  4. Display de 7 segmentos

@@ -4,14 +4,15 @@
 
 Se implementara un sistema basado en microcontrolador que decodifique un número de 4 bits que será mostrado en el display de 7 segmentos. 
 
-Material
+##Material
 
 Para el desarrollo de esta practica se utilizara:
- Protoboard
- PIC18F4550/ATmega328p
- 8 push buttom
- Display de 7 segmentos
- Resistencias de 1KΩ
+ 1. Protoboard
+![image](![](https://www.google.com/url?sa=i&url=https%3A%2F%2Felectronicamade.com%2Fprotoboard-placa-de-prueba%2F&psig=AOvVaw22de__T84HXjS_vA-Aw0lM&ust=1647022980329000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPCB1fCUvPYCFQAAAAAdAAAAABAP)
+ 2. PIC18F4550/ATmega328p
+ 3. 2 Dip Switch o Switch deslizable de 4 posiciones
+ 4. Display de 7 segmentos
+ 5. 10 Resistencias de 1KΩ
 
 ## Desarrollo
 
@@ -35,5 +36,11 @@ Se asignara el valor de 0 a núm. 3 para después sumarlo con núm. 1 y después
 ![image](https://user-images.githubusercontent.com/57148339/157714833-1e02785a-399c-403e-9ed0-d276462f6bc8.png)
 
 ## Resultados
+1. ¿Se presentó algún problema al usar sólo 4 pines del puerto para leer cada uno de los números? De ser así, ¿cómo lo solucionaste?
 
+2. Menciona algún otro problema presentado y la forma de solucionarlo
+
+
+## Video de prueba
+https://youtu.be/UK1raEjx29Q
 

@@ -13,7 +13,7 @@ Para el desarrollo de esta practica se utilizara:
  Display de 7 segmentos
  Resistencias de 1KΩ
 
-Desarrollo
+## Desarrollo
 
 1.-Se definió los puertos B y C como entada y el puerto D como salida, además se definieron 4 variables que se usaran en el programa: num1, num2 y mask.
 
@@ -32,5 +32,7 @@ Se asignara el valor de 0 a núm. 3 para después sumarlo con núm. 1 y después
 4.- Para saber que valor mandar al puerto D para que se refleje en el display los números deseados, se realizo la siguiente tabla de verdad considerando que nuestro display es de cátodo común.
 
 ![image](https://user-images.githubusercontent.com/57148339/157714833-1e02785a-399c-403e-9ed0-d276462f6bc8.png)
+
+## Resultados
 
 

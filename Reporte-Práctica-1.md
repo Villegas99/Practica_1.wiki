@@ -1,4 +1,4 @@
-# Practica 1
+# Práctica 1 Decodificador de 7 segmentos
 
 ## Introducción 
 

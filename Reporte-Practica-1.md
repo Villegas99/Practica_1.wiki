@@ -27,6 +27,7 @@ Se asignara el valor de 0 a núm. 3 para después sumarlo con núm. 1 y después
 3.- Nuestro decodificador consiste en cargar en mask el numero con el cual será comparado nuesto num. 3; si no son iguales se llamara a la sig. subrutina donde se cargara el numero siguiente; de ser iguales se mandara en el puerto D el numero puesto en mask y asi reflejar el resultado de nuestra suma. En caso de que el valor de Num. 3 excede el valor de F se asignara al display el carácter "-".
 
 ![image](https://user-images.githubusercontent.com/57148339/157711360-b8fb10f8-c26d-46af-9f94-5ff3bed92bdd.png)
+
 ![image](https://user-images.githubusercontent.com/57148339/157711410-f51c6cc0-bb25-4554-a780-a200205526cb.png)
 
 4.- Para saber que valor mandar al puerto D para que se refleje en el display los números deseados, se realizo la siguiente tabla de verdad considerando que nuestro display es de cátodo común.

@@ -1,5 +1,11 @@
 # Práctica 1 Decodificador de 7 segmentos
 
+## Integrantes
+
+- Ricardo García Sedano                         A01329022
+- Sergio Iván Villegas Arenas                 A01625055
+- Sherlyn Quetzal López Hernández     A01732822
+
 ## Introducción 
 
 Se implementara un sistema basado en microcontrolador que decodifique un número de 4 bits que será mostrado en el display de 7 segmentos. 

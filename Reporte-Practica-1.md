@@ -1,6 +1,6 @@
-Practica 1
+# Practica 1
 
-Introducción 
+## Introducción 
 
 Se implementara un sistema basado en microcontrolador que decodifique un número de 4 bits que será mostrado en el display de 7 segmentos. 
 

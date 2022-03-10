@@ -16,6 +16,7 @@ Para el desarrollo de esta práctica se utilizara:
 ![image](https://github.com/sherloher14/tec/blob/2a8802d045c0f7221cb782a4268c9c7911af4247/arduino-uno-frontal.jpg)
 
  3. 2 Dip Switch o Switch interruptor deslizable de 4 posiciones
+
 ![imagen](https://github.com/sherloher14/tec/blob/b38fa2fab8a0c4f0dcd1ef30dfdb7070758b1af5/dip.JPG)
 
  4. Display de 7 segmentos

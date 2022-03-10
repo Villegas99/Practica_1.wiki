@@ -6,13 +6,25 @@ Se implementara un sistema basado en microcontrolador que decodifique un número
 
 ##Material
 
-Para el desarrollo de esta practica se utilizara:
+Para el desarrollo de esta práctica se utilizara:
  1. Protoboard
+
 ![image](https://github.com/sherloher14/tec/blob/a01ceb76c1fcfe063de4c2bdf3535412ec295628/comprar-placa-protoboard-mediana-400-contactos-precio-oferta.jpg)
+
  2. PIC18F4550/ATmega328p
- 3. 2 Dip Switch o Switch deslizable de 4 posiciones
+
+![image](https://github.com/sherloher14/tec/blob/2a8802d045c0f7221cb782a4268c9c7911af4247/arduino-uno-frontal.jpg)
+
+ 3. 2 Dip Switch o Switch interruptor deslizable de 4 posiciones
+![imagen](https://github.com/sherloher14/tec/blob/b38fa2fab8a0c4f0dcd1ef30dfdb7070758b1af5/dip.JPG)
+
  4. Display de 7 segmentos
+
+![imagen](https://github.com/sherloher14/tec/blob/82e5c4c96072ae347231e8bb187a52e5d437017b/im-display-7-segmentos-catodo-comun.jpg)
+
  5. 10 Resistencias de 1KΩ
+
+![imagen](https://github.com/sherloher14/tec/blob/6eefaabe8f91f528fe3fc7e9e622a3547eeaddf5/resistencia-th-1k-ohm-1w.jpg)
 
 ## Desarrollo
 

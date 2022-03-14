@@ -56,8 +56,10 @@ Se asignara el valor de 0 a núm. 3 para después sumarlo con núm. 1 y después
 
 ## Resultados
 1. ¿Se presentó algún problema al usar sólo 4 pines del puerto para leer cada uno de los números? De ser así, ¿cómo lo solucionaste?
+Sí, pero fue error de programación porque los números no estaban bien escritos en formato hexadecimal, entonces se tuvo que recurrir a consultar la tabla de verdad y checar la configuración de los leds del display de 7 segmentos, al tener en cuenta esto se pudo corregir el problema.
 
-2. Menciona algún otro problema presentado y la forma de solucionarlo
+2. Menciona algún otro problema presentado y la forma de solucionarlo.
+Tuvimos un error al armar el circuito porque los puertos del dip switch hacían corto y esto provocaba que no se mostraran los números correctamente en las pruebas. Para corregirlo, cambiamos de elementos eléctricos. También fue un poco problemático trabajar con Arduino, ya que nosotros solo teníamos conocimiento sobre compilar y subir el programa con MplabX y el PIC. Esto se solucionó con ayuda de tutoriales. En lo general, fue complicado retomar conocimientos de lenguaje ensamblador tras haber cursado la materia hace más de un año, pero esperamos seguir aprendiendo y desarrollar nuevas habilidades con Arduino.
 
 
 ## Video de prueba
